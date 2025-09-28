@@ -1,0 +1,142 @@
+.timer-settings-modal {
+  background-color: var(--card-bg);
+  border-radius: 10px;
+  box-shadow: var(--box-shadow);
+  width: 100%;
+  max-width: 500px;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.settings-section {
+  padding: 15px 20px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.settings-section h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: var(--text-color);
+}
+
+.time-inputs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin-bottom: 5px;
+}
+
+.form-group input[type="number"] {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  font-size: 0.9rem;
+  color: var(--text-color);
+  background-color: var(--card-bg);
+}
+
+.form-group.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.form-group.checkbox input {
+  margin: 0;
+}
+
+.form-group.checkbox label {
+  margin-bottom: 0;
+  cursor: pointer;
+}
+
+.interval-input {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.interval-input input {
+  width: 60px;
+}
+
+.interval-input span {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.sound-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.sound-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.sound-option label {
+  flex: 1;
+  margin-bottom: 0;
+  cursor: pointer;
+}
+
+.test-sound-btn {
+  background-color: transparent;
+  border: 1px solid var(--border-color);
+  padding: 3px 8px;
+  font-size: 0.8rem;
+  border-radius: 4px;
+  color: var(--text-secondary);
+}
+
+.test-sound-btn:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+  color: var(--text-color);
+}
+
+.modal-footer {
+  padding: 15px 20px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.save-settings-btn {
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.save-settings-btn:hover {
+  background-color: var(--primary-hover);
+}
+
+@media (max-width: 500px) {
+  .time-inputs {
+    grid-template-columns: 1fr;
+  }
+
+  .sound-options {
+    grid-template-columns: 1fr;
+  }
+}
